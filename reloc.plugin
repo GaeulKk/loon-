@@ -1,6 +1,9 @@
-#!name = Local Loopback 10.7.0.1
+#!name = 本機開發服務回環
+#!desc = 替代 LocalDevVPN，實現 10.7.0.1 本機回環
+#!loon_version = 3.5.3(1007)
 
 [General]
+ipv6-vif = off
 include-tun = 10.7.0.1/32
 
 [IP Rewrite]
